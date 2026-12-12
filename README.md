@@ -1,6 +1,6 @@
 # CDC Diabetes Risk Predictor: Traditional ML vs. Deep Learning
 
-**Authors:** Shatlyn Henriquez & Alyssa Grullon  
+**Authors:** Shatlyn Henriquez
 **Course:** CSC 466 – Artificial Intelligence & Machine Learning (Farmingdale State College)
 
 ## Overview
